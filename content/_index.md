@@ -1,5 +1,9 @@
 +++
 title = 'Domov'
-description = 'Hello'
+description = 'Main page'
 +++
-I just wanted to say hello
+Hello, I'm a student at ZČU.
+
+I like programming.
+
+[GitHub](https://github.com/SomeKristi)
