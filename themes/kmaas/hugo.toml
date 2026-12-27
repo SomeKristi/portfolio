@@ -1,6 +1,7 @@
 baseURL = 'https://example.org/'
-languageCode = 'en-US'
 title = 'My New Hugo Site'
+locale = "en-US"
+
 
 [menus]
   [[menus.main]]
@@ -16,22 +17,22 @@ title = 'My New Hugo Site'
   
 
   # Footer menu
-  [[menus.footer]]
-    name = "About"
-    pageRef = "/about"
-    weight = 10
-  [[menus.footer]]
-    name = "Contact"
-    pageRef = "/contact"
-    weight = 20
-  [[menus.footer]]
-    name = 'Tags'
-    pageRef = '/tags'
-    weight = 30
-  [[menus.footer]]
-    name = 'Search'
-    pageRef = '/search/'
-    weight = 40
+  #[[menus.footer]]
+  #  name = "About"
+  #  pageRef = "/about"
+  #  weight = 10
+  #[[menus.footer]]
+  #  name = "Contact"
+  #  pageRef = "/contact"
+  #  weight = 20
+  #[[menus.footer]]
+  #  name = 'Tags'
+  #  pageRef = '/tags'
+  #  weight = 30
+  #[[menus.footer]]
+  #  name = 'Search'
+  #  pageRef = '/search/'
+  #  weight = 40
 
 
 

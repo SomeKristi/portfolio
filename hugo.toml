@@ -1,7 +1,12 @@
 baseURL = 'https://kmaas.cz/'
-languageCode = 'cs-cz'
+locale = "en-US"
 title = 'Kristián Maas'
 theme = 'kmaas'
+
+
+[params]
+  # Hide Header (Single page mode)
+  hideHeader = true
 
 [menus]
   [[menus.main]]
@@ -9,16 +14,18 @@ theme = 'kmaas'
     pageRef = '/'
     weight = 10
 
-  [[menus.main]]
-    name = 'Blog'
-    pageRef = '/posts'
-    weight = 20
+#  [[menus.main]]
+#    name = 'Blog'
+#    pageRef = '/posts'
+#    weight = 20
 
   [[menus.main]]
     name = 'Projekty'
     pageRef = '/projects'
     weight = 15
 
+
+  footer = false
 
 
 [caches]

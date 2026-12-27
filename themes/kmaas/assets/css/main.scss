@@ -5,6 +5,7 @@
 @import "pagelist";
 @import "footer";
 
+:where(a[href]) {color: var(--color-primary-300);}
 
 body {
   background-color: var(--color-primary-950);

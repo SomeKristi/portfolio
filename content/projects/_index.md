@@ -1,5 +1,7 @@
 +++
 title = 'Projekty'
-description = 'Moje Projekty'
+description = 'My Projects'
 +++
-Moje Projekty
+
+
+Currently Empty. :(
